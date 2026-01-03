@@ -1,57 +1,70 @@
 # Text Chunker
 
-A simple Chrome extension that splits very long text (e.g., 11-hour video transcripts) into 13–14 roughly equal chunks, with one-click copy buttons for each part. Perfect for copying large texts in manageable pieces.
+A powerful Chrome extension that splits extremely long text (e.g., 11-hour video transcripts, books, articles) into **13–14 roughly equal chunks** — perfect for copying or sharing in parts.
+
+Designed for speed and reliability: paste → split → copy or download instantly.
 
 ## Features
 
-- Paste any long text and split it into **13 or 14 chunks** (randomly chosen for natural variation)
-- Each chunk has a large **Copy** button for instant clipboard copying
-- Collapsible chunks — preview only by default, click to expand full text
-- Full **history** of all previous splits with timestamps
-- Data persists forever (even after closing Chrome or restarting your computer)
-- Clean, minimal interface focused on fast copying
-- No permissions beyond local storage
+- **Smart splitting** into 13 or 14 chunks (randomly varied for natural breaks)
+- **One-click Copy** button for each chunk (with "Copied!" feedback)
+- Collapsible chunks — shows short preview + word count by default
+- Click any chunk to expand full text
+- **Download All as separate TXT files**
+- **Download All as a single ZIP file** (instant, works offline)
+- Full **persistent history** with timestamps — never lose past splits
+- Clean, minimal, distraction-free interface
+- All data saved locally — works across sessions and restarts
+- No internet required after installation
 
 ## Screenshots
 
-*(Add screenshots here later by dragging images into GitHub)*
+*(Add your own screenshots here later — recommended: main UI, after split, ZIP download alert)*
 
-## Installation (for users)
+## Installation
 
-1. Download or clone this repository.
+1. Download or clone this repository
 2. Open Chrome and go to `chrome://extensions/`
-3. Enable **Developer mode** (top right)
+3. Enable **Developer mode** (top right toggle)
 4. Click **Load unpacked**
-5. Select the folder containing this extension
-6. The Text Chunker icon will appear in your toolbar
+5. Select the `text-chunker` folder
+6. Pin the Text Chunker icon to your toolbar for quick access
 
-## Usage
+## How to Use
 
-1. Click the extension icon
-2. Paste your long text (e.g., a full transcript)
+1. Click the extension icon in your toolbar
+2. Paste your long text into the box
 3. Click **Split into 13-14 Chunks**
-4. Click the green **Copy** button next to any part to copy it
-5. All splits are saved in history for later use
+4. Use the green **Copy** buttons to copy individual parts
+5. Or click:
+   - **Download All as TXT Files** → get 13–14 separate .txt files
+   - **Download All as ZIP** → get one .zip containing all parts (e.g., `Part_01.txt`, `Part_02.txt`, ...)
+6. View and reuse past splits in the **History** section
 
-## Development
+## Files Included
 
-### Files
 - `manifest.json` — Extension configuration
-- `popup.html` — Popup UI
-- `popup.js` — Core logic (splitting, storage, copy)
-- `icon*.png` — Extension icons (16, 32, 48, 128)
+- `popup.html` & `popup.js` — User interface and core logic
+- `jszip.min.js` — Bundled for instant offline ZIP creation
+- Icon files (`icon16.png`, etc.)
 
-### Built With
-- Pure HTML/CSS/JavaScript (no frameworks)
-- Chrome Extensions API (`chrome.storage.local`, `navigator.clipboard`)
+Built with vanilla HTML/CSS/JavaScript — no frameworks, no bloat.
+
+## Why This Extension?
+
+Perfect for:
+- YouTube transcript creators
+- Podcasters
+- Researchers handling long documents
+- Anyone who needs to break massive text into manageable, copyable pieces
+
+Fast. Reliable. Private. Made for real-world use.
 
 ## License
 
-MIT License — feel free to use, modify, and distribute.
-
-## Author
-
-Made with ❤️ for anyone dealing with massive transcripts or long texts.
+MIT License — free to use, modify, and share.
 
 ---
-⭐ If you find this useful, consider starring the repo!
+Made with ❤️ for anyone battling giant walls of text.
+
+⭐ Star this repo if it saves you time!
